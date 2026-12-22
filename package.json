@@ -1,0 +1,45 @@
+{
+  "name": "exports-from-string",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Load a Node module from a string. TypeScript rewrite of require-from-string with type definitions and an exports map.",
+  "license": "MIT",
+  "author": "walsykerem",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test",
+    "pack:npm": "npm run build && mkdir -p ../npm/dist && cp dist/index.js dist/index.d.ts dist/index.js.map dist/index.d.ts.map ../npm/dist/",
+    "prepublishOnly": "npm run clean && npm run build && npm test"
+  },
+  "keywords": [
+    "require",
+    "from",
+    "string",
+    "module",
+    "loader",
+    "typescript"
+  ],
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
