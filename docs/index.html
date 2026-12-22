@@ -161,13 +161,13 @@ const value: any = requireFromString('module.exports = 1', 'virtual.js', {
                   <th scope="row"><code>options.prependPaths</code></th>
                   <td><code>string[]</code></td>
                   <td><code>[]</code></td>
-                  <td>Resolution paths tried before Node's default paths. Node.js only; ignored in browser builds.</td>
+                  <td>Resolution paths tried before Node's default paths. Node.js only.</td>
                 </tr>
                 <tr>
                   <th scope="row"><code>options.appendPaths</code></th>
                   <td><code>string[]</code></td>
                   <td><code>[]</code></td>
-                  <td>Resolution paths tried after Node's default paths. Node.js only; ignored in browser builds.</td>
+                  <td>Resolution paths tried after Node's default paths. Node.js only.</td>
                 </tr>
               </tbody>
             </table>
@@ -215,8 +215,8 @@ const value: any = requireFromString('module.exports = 1', 'virtual.js', {
                 </tr>
                 <tr>
                   <th scope="row">Browser bundlers</th>
-                  <td><span class="chip chip--limited">Limited</span></td>
-                  <td>Node built-ins (<code>node:module</code>, <code>node:path</code>) are the limit.</td>
+                  <td><span class="chip chip--limited">Not supported</span></td>
+                  <td>Requires Node.js built-ins (<code>node:module</code>, <code>node:path</code>); no browser shims are provided.</td>
                 </tr>
               </tbody>
             </table>
