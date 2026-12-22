@@ -131,6 +131,12 @@ implementation against the original package on identical cases.
 - `src/` - TypeScript source
 - `tests/` - test suite, run against the built `dist`
 - `dist/` - compiled output from `npm run build`
+- `docs/` - the GitHub Pages site (static HTML and CSS, no build step)
+
+## Website
+
+The project page is `docs/index.html`, served with GitHub Pages at
+https://walsykerem.github.io/exports-from-string/.
 
 ## License
 
