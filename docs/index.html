@@ -39,7 +39,6 @@
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="page-title">
       <h1 id="page-title">exports-from-string</h1>
-      <p class="hatnote">For the original package, see <a href="https://www.npmjs.com/package/require-from-string">require-from-string</a>.</p>
       <p class="hero__definition">Evaluates a CommonJS module from a string and returns its exports, with full TypeScript types and zero dependencies.</p>
       <pre class="code code--install"><code><span class="prompt">$</span> npm install exports-from-string</code></pre>
     </section>
@@ -66,30 +65,30 @@
         <table>
           <caption class="visually-hidden">Package information</caption>
           <tbody>
-            <tr><th scope="row">Type</th><td>Library</td></tr>
-            <tr><th scope="row">Author</th><td>Kerem Urhan</td></tr>
+            <tr><th scope="row">Type</th><td><a href="#api">Library</a></td></tr>
+            <tr><th scope="row">Author</th><td><a href="#author">Kerem Urhan</a></td></tr>
             <tr><th scope="row">License</th><td>MIT</td></tr>
-            <tr><th scope="row">Runtime</th><td>Node.js</td></tr>
-            <tr><th scope="row">Dependencies</th><td>0</td></tr>
+            <tr><th scope="row">Runtime</th><td><a href="#install">Node.js</a></td></tr>
+            <tr><th scope="row">Dependencies</th><td><a href="#overview">0</a></td></tr>
           </tbody>
         </table>
       </aside>
 
       <article class="article">
         <section id="overview" aria-labelledby="overview-heading">
-          <h2 id="overview-heading">Overview</h2>
+          <h2 id="overview-heading"><a class="section-link" href="#overview" aria-label="Permalink to Overview"></a>Overview</h2>
           <p>exports-from-string is a zero-dependency npm package that evaluates a CommonJS module from a string and returns its exports. It is a maintained TypeScript rewrite of require-from-string 2.0.2, with bundled type definitions and a standard exports map.</p>
           <p>The evaluated code runs exactly like a required module: <code>module.exports</code> and the <code>exports</code> alias behave as usual, <code>__filename</code> and <code>__dirname</code> come from the filename argument, and relative requires resolve from that filename's directory. The temporary module never enters <code>require.cache</code>.</p>
         </section>
 
         <section id="install" aria-labelledby="install-heading">
-          <h2 id="install-heading">Install</h2>
+          <h2 id="install-heading"><a class="section-link" href="#install" aria-label="Permalink to Install"></a>Install</h2>
           <p>Requires Node.js 18 or newer.</p>
           <pre class="code"><code>npm install exports-from-string</code></pre>
         </section>
 
         <section id="quick-start" aria-labelledby="quick-start-heading">
-          <h2 id="quick-start-heading">Quick start</h2>
+          <h2 id="quick-start-heading"><a class="section-link" href="#quick-start" aria-label="Permalink to Quick start"></a>Quick start</h2>
 
           <h3>CommonJS</h3>
           <pre class="code"><code>const requireFromString = require('exports-from-string');
@@ -113,7 +112,7 @@ const value: any = requireFromString('module.exports = 1', 'virtual.js', {
         </section>
 
         <section id="api" aria-labelledby="api-heading">
-          <h2 id="api-heading">API</h2>
+          <h2 id="api-heading"><a class="section-link" href="#api" aria-label="Permalink to API"></a>API</h2>
           <pre class="code"><code>requireFromString(code, filename?, options?)</code></pre>
           <div class="table-wrap" role="group" aria-label="API parameters table, scrollable" tabindex="0">
             <table class="data">
@@ -164,7 +163,7 @@ const value: any = requireFromString('module.exports = 1', 'virtual.js', {
         </section>
 
         <section id="compatibility" aria-labelledby="compatibility-heading">
-          <h2 id="compatibility-heading">Compatibility</h2>
+          <h2 id="compatibility-heading"><a class="section-link" href="#compatibility" aria-label="Permalink to Compatibility"></a>Compatibility</h2>
           <div class="table-wrap" role="group" aria-label="Compatibility table, scrollable" tabindex="0">
             <table class="data">
               <caption>Compatibility and verification status</caption>
@@ -212,7 +211,7 @@ const value: any = requireFromString('module.exports = 1', 'virtual.js', {
         </section>
 
         <section id="behavior" aria-labelledby="behavior-heading">
-          <h2 id="behavior-heading">Behavior</h2>
+          <h2 id="behavior-heading"><a class="section-link" href="#behavior" aria-label="Permalink to Behavior"></a>Behavior</h2>
           <dl class="notes">
             <dt>Fresh module per call</dt>
             <dd>Each call compiles into a new <code>Module</code> instance, so no exports are shared between calls and nothing enters <code>require.cache</code>.</dd>
@@ -225,12 +224,12 @@ const value: any = requireFromString('module.exports = 1', 'virtual.js', {
         </section>
 
         <section id="benchmark" aria-labelledby="benchmark-heading">
-          <h2 id="benchmark-heading">Benchmark</h2>
+          <h2 id="benchmark-heading"><a class="section-link" href="#benchmark" aria-label="Permalink to Benchmark"></a>Benchmark</h2>
           <p>200,000 runs of exports-from-string and require-from-string 2.0.2 produced identical output, and the two tarballs are 4.0 KB and 4.1 KB. Both packages run the same algorithm, so no speedup is claimed.</p>
         </section>
 
         <section id="development" aria-labelledby="development-heading">
-          <h2 id="development-heading">Development</h2>
+          <h2 id="development-heading"><a class="section-link" href="#development" aria-label="Permalink to Development"></a>Development</h2>
           <pre class="code"><code>npm install
 npm run build
 npm test</code></pre>
@@ -238,7 +237,7 @@ npm test</code></pre>
         </section>
 
         <section id="author" aria-labelledby="author-heading">
-          <h2 id="author-heading">Author</h2>
+          <h2 id="author-heading"><a class="section-link" href="#author" aria-label="Permalink to Author"></a>Author</h2>
           <div class="author-card">
             <picture>
               <source srcset="assets/kerem-urhan.avif" type="image/avif">
@@ -266,6 +265,7 @@ npm test</code></pre>
       <nav class="footer__nav" aria-label="Project and author links">
         <a href="https://github.com/walsykerem/exports-from-string">Repository</a>
         <a href="https://www.npmjs.com/package/exports-from-string">npm package</a>
+        <a href="exports-from-string.md">Markdown</a>
         <a href="https://www.linkedin.com/in/kerem-urhan-225870436/">LinkedIn</a>
         <a href="https://github.com/walsykerem">GitHub</a>
       </nav>

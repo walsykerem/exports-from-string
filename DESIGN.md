@@ -105,12 +105,20 @@ components:
     border: "1px solid {colors.hairline-strong}"
     rounded: "{rounded.xs}"
     padding: 12px 16px
+  panel:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.ink}"
+    border: "1px solid {colors.hairline-strong}"
+    rounded: "{rounded.xs}"
+    padding: 12px 16px
+    usedBy: "toc, infobox"
   infobox:
     backgroundColor: "{colors.surface}"
     textColor: "{colors.ink}"
     border: "1px solid {colors.hairline-strong}"
     rounded: "{rounded.xs}"
     padding: 12px 16px
+    rows: "value links to its section anchor when one exists (Type to API, Author to Author, Runtime to Install, Dependencies to Overview)"
   heading-section:
     fontFamily: "Cormorant Garamond"
     fontSize: 32px
@@ -138,13 +146,25 @@ components:
     headerTypography: "{typography.label}"
     headerTextColor: "{colors.muted}"
     rounded: "{rounded.xs}"
+  text-link:
+    textColor: "{colors.link}"
+    hoverTextColor: "{colors.ink}"
+    activeTextColor: "{colors.primary-active}"
+    decoration: "underline 1px, offset 2px"
+    focus: "2px solid {colors.primary-active}, offset 2px"
+    usedBy: "header links, toc links, article links, infobox values, footer links"
+  section-link:
+    textColor: "{colors.muted}"
+    hoverTextColor: "{colors.ink}"
+    typography: "{typography.label}"
+    content: "section number, links to the section anchor"
   chip:
     backgroundColor: transparent
     textColor: "{colors.body}"
     border: "1px solid {colors.hairline-strong}"
     typography: "{typography.label}"
     rounded: "{rounded.xs}"
-    padding: 1px 6px
+    padding: 2px 6px
   chip-verified:
     backgroundColor: "{colors.ink}"
     textColor: "{colors.canvas}"
