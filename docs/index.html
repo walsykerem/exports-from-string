@@ -19,40 +19,29 @@
     <div class="topbar__inner">
       <a class="wordmark" href="#top">exports-from-string</a>
       <div class="author">
-        <span class="author-chip">
+        <a class="author-chip" href="#author">
           <picture>
             <source srcset="assets/kerem-urhan.avif" type="image/avif">
             <source srcset="assets/kerem-urhan.webp" type="image/webp">
-            <img src="assets/kerem-urhan.jpg" alt="Kerem Urhan" width="32" height="32" loading="lazy" decoding="async">
+            <img src="assets/kerem-urhan.jpg" alt="" width="24" height="24" loading="lazy" decoding="async">
           </picture>
           <span class="author-chip__name">Kerem Urhan</span>
-        </span>
-        <a class="icon-link" href="https://www.linkedin.com/in/kerem-urhan-225870436/" aria-label="Kerem Urhan on LinkedIn">
-          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
-            <path fill="currentColor" d="M3.6 2.2a1.4 1.4 0 1 1-2.8 0 1.4 1.4 0 0 1 2.8 0ZM1 5h2.9v9H1V5Zm4.8 0h2.8v1.2h.04c.39-.7 1.34-1.44 2.76-1.44 2.95 0 3.5 1.86 3.5 4.28V14H12V9.6c0-1.05-.02-2.4-1.5-2.4-1.5 0-1.73 1.14-1.73 2.32V14H5.8V5Z"/>
-          </svg>
         </a>
-        <a class="icon-link" href="https://github.com/walsykerem" aria-label="walsykerem on GitHub">
-          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
-            <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
-          </svg>
-        </a>
+        <nav class="author-links" aria-label="Author and package links">
+          <a href="https://www.linkedin.com/in/kerem-urhan-225870436/">LinkedIn</a>
+          <a href="https://www.npmjs.com/package/exports-from-string">npm</a>
+          <a href="https://github.com/walsykerem">GitHub</a>
+        </nav>
       </div>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="page-title">
-      <p class="hero__eyebrow">CommonJS module loader &middot; npm package</p>
       <h1 id="page-title">exports-from-string</h1>
+      <p class="hatnote">For the original package, see <a href="https://www.npmjs.com/package/require-from-string">require-from-string</a>.</p>
       <p class="hero__definition">Evaluates a CommonJS module from a string and returns its exports, with full TypeScript types and zero dependencies.</p>
-      <p class="statusline">
-        <span>v1.0.0</span>
-        <span>MIT</span>
-        <span>Node &gt;= 18</span>
-        <span>0 dependencies</span>
-      </p>
-      <pre class="code code--install"><code>npm install exports-from-string</code></pre>
+      <pre class="code code--install"><code><span class="prompt">$</span> npm install exports-from-string</code></pre>
     </section>
 
     <div class="layout">
@@ -78,11 +67,10 @@
           <caption class="visually-hidden">Package information</caption>
           <tbody>
             <tr><th scope="row">Type</th><td>Library</td></tr>
+            <tr><th scope="row">Author</th><td>Kerem Urhan</td></tr>
             <tr><th scope="row">License</th><td>MIT</td></tr>
             <tr><th scope="row">Runtime</th><td>Node.js</td></tr>
             <tr><th scope="row">Dependencies</th><td>0</td></tr>
-            <tr><th scope="row">Tests</th><td>22/22</td></tr>
-            <tr><th scope="row">Throughput</th><td>about 1.01x</td></tr>
           </tbody>
         </table>
       </aside>
@@ -238,36 +226,7 @@ const value: any = requireFromString('module.exports = 1', 'virtual.js', {
 
         <section id="benchmark" aria-labelledby="benchmark-heading">
           <h2 id="benchmark-heading">Benchmark</h2>
-          <div class="table-wrap" role="group" aria-label="Benchmark table, scrollable" tabindex="0">
-            <table class="data">
-              <caption>exports-from-string against require-from-string 2.0.2. 200,000 runs produced identical output. No speedup claim: about 1.01x is within measurement noise.</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Measurement</th>
-                  <th scope="col">exports-from-string</th>
-                  <th scope="col">require-from-string 2.0.2</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">Parity (200,000 runs)</th>
-                  <td>identical</td>
-                  <td>identical</td>
-                </tr>
-                <tr>
-                  <th scope="row">Throughput</th>
-                  <td>835 ops/s</td>
-                  <td>828 ops/s</td>
-                </tr>
-                <tr>
-                  <th scope="row">Tarball size</th>
-                  <td>4.0 KB</td>
-                  <td>4.1 KB</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="table-note">835 vs 828 ops/s is about 1.01x. Both packages run the same algorithm, so read the result as no regression, not as a speedup.</p>
+          <p>200,000 runs of exports-from-string and require-from-string 2.0.2 produced identical output, and the two tarballs are 4.0 KB and 4.1 KB. Both packages run the same algorithm, so no speedup is claimed.</p>
         </section>
 
         <section id="development" aria-labelledby="development-heading">
@@ -275,7 +234,7 @@ const value: any = requireFromString('module.exports = 1', 'virtual.js', {
           <pre class="code"><code>npm install
 npm run build
 npm test</code></pre>
-          <p><code>npm test</code> runs the 22-test suite with <code>node --test</code> against the built <code>dist/</code> output.</p>
+          <p><code>npm test</code> runs the test suite with <code>node --test</code> against the built <code>dist/</code> output.</p>
         </section>
 
         <section id="author" aria-labelledby="author-heading">
@@ -284,7 +243,7 @@ npm test</code></pre>
             <picture>
               <source srcset="assets/kerem-urhan.avif" type="image/avif">
               <source srcset="assets/kerem-urhan.webp" type="image/webp">
-              <img src="assets/kerem-urhan.jpg" alt="Kerem Urhan" width="72" height="72" loading="lazy" decoding="async">
+              <img src="assets/kerem-urhan.jpg" alt="" width="64" height="64" loading="lazy" decoding="async">
             </picture>
             <div class="author-card__body">
               <p class="author-card__name">Kerem Urhan</p>
@@ -303,7 +262,7 @@ npm test</code></pre>
 
   <footer class="footer">
     <div class="footer__inner">
-      <p class="footer__meta">exports-from-string 1.0.0 &middot; MIT &middot; Kerem Urhan</p>
+      <p class="footer__meta">exports-from-string &middot; MIT &middot; Kerem Urhan</p>
       <nav class="footer__nav" aria-label="Project and author links">
         <a href="https://github.com/walsykerem/exports-from-string">Repository</a>
         <a href="https://www.npmjs.com/package/exports-from-string">npm package</a>
